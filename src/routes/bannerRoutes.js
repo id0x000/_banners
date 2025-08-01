@@ -1,0 +1,10 @@
+const express = require('express');
+const bannerController = require('../controllers/bannerController');
+
+const router = express.Router();
+
+router.get('/banner', bannerController.serveBanner);
+router.get('/banners', bannerController.getAvailableBanners);
+router.get('/health', bannerController.healthCheck);
+
+module.exports = router; 

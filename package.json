@@ -1,0 +1,27 @@
+{
+  "name": "lokes-banner-api",
+  "version": "1.0.0",
+  "description": "Banner serving API by Akchual Dev - Powered by AimGuard",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "test": "jest"
+  },
+  "keywords": ["banner", "api", "express", "nodejs", "lokes", "aimguard", "akchual-dev"],
+  "author": "Akchual Dev",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.0",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "jest": "^29.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+} 
